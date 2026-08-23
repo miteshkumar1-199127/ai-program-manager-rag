@@ -1,0 +1,2 @@
+"""CommitLens application package."""
+

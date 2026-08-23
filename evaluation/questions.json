@@ -1,0 +1,150 @@
+[
+  {
+    "id": "Q01",
+    "question": "Who owned the API feature work, how did its deadline change, and was it completed?",
+    "category": "owner_deadline_completion",
+    "expected_answer": "Daniel Ortiz owned the parent API commitment. Completion moved from 30 January to 2 February because of an audit-logging defect. Omar fixed the defect on 2 February, Daniel verified it, and later status reporting confirmed feature completion.",
+    "relevant_sources": [
+      "minutes/04_pilot_readiness_minutes_2026-01-30.md",
+      "status/03_weekly_status_2026-02-06.md"
+    ]
+  },
+  {
+    "id": "Q02",
+    "question": "Why did pilot onboarding move from 12 February to 16 February?",
+    "category": "deadline_change",
+    "expected_answer": "Onboarding moved because a security patch and retest had to complete before customer onboarding. The retest passed on 13 February and onboarding proceeded on 16 February.",
+    "relevant_sources": [
+      "minutes/05_security_review_minutes_2026-02-10.md",
+      "status/04_weekly_status_2026-02-13.md"
+    ]
+  },
+  {
+    "id": "Q03",
+    "question": "What happened to scheduled CSV and dark mode in the launch scope?",
+    "category": "scope_decision",
+    "expected_answer": "Scheduled CSV was deferred to the post-launch backlog and dark mode was removed from launch scope on 15 January.",
+    "relevant_sources": [
+      "minutes/02_scope_review_minutes_2026-01-15.md",
+      "status/01_weekly_status_2026-01-16.md"
+    ]
+  },
+  {
+    "id": "Q04",
+    "question": "Which commitments changed after the security review?",
+    "category": "changed_commitments",
+    "expected_answer": "The signed export-link fix/retest, pilot regression, and pilot onboarding commitments changed following the security review.",
+    "relevant_sources": [
+      "minutes/05_security_review_minutes_2026-02-10.md"
+    ]
+  },
+  {
+    "id": "Q05",
+    "question": "Was the accessibility audit completed before launch, and what was the result?",
+    "category": "completion_evidence",
+    "expected_answer": "Yes. Elena completed the audit on 6 February; critical keyboard and screen-reader journeys passed and only two non-blocking defects remained.",
+    "relevant_sources": [
+      "status/03_weekly_status_2026-02-06.md",
+      "minutes/07_launch_readiness_minutes_2026-02-23.md"
+    ]
+  },
+  {
+    "id": "Q06",
+    "question": "How many pilot customers were active before general availability?",
+    "category": "readiness_lookup",
+    "expected_answer": "Three pilot customers were active before general availability; Acme completed onboarding on 20 February.",
+    "relevant_sources": [
+      "minutes/07_launch_readiness_minutes_2026-02-23.md"
+    ]
+  },
+  {
+    "id": "Q07",
+    "question": "What was the final launch decision and who approved it?",
+    "category": "governance_decision",
+    "expected_answer": "Launch readiness was approved for 27 February by Maya Chen, with the accepted Safari severity-three item treated as post-launch work.",
+    "relevant_sources": [
+      "minutes/07_launch_readiness_minutes_2026-02-23.md",
+      "status/06_launch_status_2026-02-27.md"
+    ]
+  },
+  {
+    "id": "Q08",
+    "question": "Which post-launch commitments remained open on 27 February?",
+    "category": "open_commitments",
+    "expected_answer": "Open post-launch work included Elena's Safari export-announcement design fix, unresolved engineering ownership for implementation, and Priya's first-week anomaly review.",
+    "relevant_sources": [
+      "status/06_launch_status_2026-02-27.md"
+    ]
+  },
+  {
+    "id": "Q09",
+    "question": "Was a launch webinar ever formally committed?",
+    "category": "non_commitment",
+    "expected_answer": "No. It remained only a possibility without a committed date and was later cancelled as unnecessary for general availability.",
+    "relevant_sources": [
+      "status/04_weekly_status_2026-02-13.md",
+      "status/05_weekly_status_2026-02-20.md",
+      "minutes/07_launch_readiness_minutes_2026-02-23.md"
+    ]
+  },
+  {
+    "id": "Q10",
+    "question": "Show the full history of commitment C-019.",
+    "category": "commitment_timeline",
+    "expected_answer": "C-019 assigned pilot onboarding to Zoe Kim for 12 February, was modified to 16 February after security dependencies, and was completed for the initial partners on 16 February.",
+    "relevant_sources": [
+      "minutes/04_pilot_readiness_minutes_2026-01-30.md",
+      "minutes/05_security_review_minutes_2026-02-10.md",
+      "status/04_weekly_status_2026-02-13.md"
+    ]
+  },
+  {
+    "id": "Q11",
+    "question": "What anomaly-alert threshold was accepted for the pilot?",
+    "category": "decision_lookup",
+    "expected_answer": "Alerts were suppressed for accounts below 200 weekly events.",
+    "relevant_sources": [
+      "minutes/04_pilot_readiness_minutes_2026-01-30.md"
+    ]
+  },
+  {
+    "id": "Q12",
+    "question": "Who owned the Acme security addendum language and when was it delivered?",
+    "category": "owner_completion",
+    "expected_answer": "Marcus Lee owned the security language, due 3 February, and delivered it to Zoe on 3 February.",
+    "relevant_sources": [
+      "minutes/04_pilot_readiness_minutes_2026-01-30.md",
+      "status/03_weekly_status_2026-02-06.md"
+    ]
+  },
+  {
+    "id": "Q13",
+    "question": "Who owned the launch scope freeze and when was it completed?",
+    "category": "baseline_completion",
+    "expected_answer": "Maya Chen owned the scope freeze, due 16 January, and the 16 January status confirmed it was completed.",
+    "relevant_sources": [
+      "minutes/01_kickoff_minutes_2026-01-09.md",
+      "status/01_weekly_status_2026-01-16.md"
+    ]
+  },
+  {
+    "id": "Q14",
+    "question": "What security issue affected signed export links, and when did the retest pass?",
+    "category": "risk_resolution",
+    "expected_answer": "A severity-two issue required signed export-link expiry to be reduced from 24 hours to 15 minutes. The retest passed on 13 February.",
+    "relevant_sources": [
+      "minutes/05_security_review_minutes_2026-02-10.md",
+      "status/04_weekly_status_2026-02-13.md"
+    ]
+  },
+  {
+    "id": "Q15",
+    "question": "Who owned the Safari export-announcement fix after launch, and what ownership remained unresolved?",
+    "category": "partial_ownership",
+    "expected_answer": "Elena Petrova owned the design fix due 3 March, while engineering ownership for implementing the fix remained unresolved.",
+    "relevant_sources": [
+      "minutes/07_launch_readiness_minutes_2026-02-23.md",
+      "status/06_launch_status_2026-02-27.md"
+    ]
+  }
+]

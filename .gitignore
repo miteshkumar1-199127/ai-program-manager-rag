@@ -1,0 +1,8 @@
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.env
+artifacts/
+Week 2 Project Handout (Aug 2026).docx
+submission/AI_Program_Manager_Submission.docx
