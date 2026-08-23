@@ -4,7 +4,6 @@ AI Program Manager is an evidence-grounded RAG application for delivery leaders.
 
 The included demonstration uses a synthetic multi-document program called **Project Northstar**, created to launch the fictional Pulse Insights analytics product.
 
-![Modular architecture](submission/modular_architecture.png)
 
 ## What it includes
 
@@ -50,7 +49,6 @@ src/commitlens/retrieval Semantic, BM25, hybrid, and reranking layers
 src/commitlens/chat      Grounded answer and citation validation
 src/commitlens/ui        Streamlit portfolio interface
 tests/                   Automated regression tests
-submission/              Submission document and architecture asset
 ```
 
 ## Prerequisites
