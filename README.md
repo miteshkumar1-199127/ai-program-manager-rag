@@ -1,4 +1,4 @@
-# AI Program Manager
+﻿# AI Program Manager
 
 AI Program Manager is an evidence-grounded RAG application for delivery leaders. It answers questions about project commitments, owners, deadlines, decisions, scope changes, risks, and verified completion.
 
@@ -24,19 +24,19 @@ The included demonstration uses a synthetic multi-document program called **Proj
 
 ```text
 Offline
-Sources → Load/parse → Validate/normalize → Chunk → Embed → Pinecone + BM25
+Sources â†’ Load/parse â†’ Validate/normalize â†’ Chunk â†’ Embed â†’ Pinecone + BM25
 
 Online
-Question → Adaptive hybrid retrieval → Rerank → Expand evidence
-         → Nebius grounded answer → Citation validation → Streamlit UI
+Question â†’ Adaptive hybrid retrieval â†’ Rerank â†’ Expand evidence
+         â†’ Nebius grounded answer â†’ Citation validation â†’ Streamlit UI
 ```
 
 Pinecone structure:
 
 ```text
 Index: commitlens
-└── Namespace: project-northstar
-    └── 58 evidence chunks
+â””â”€â”€ Namespace: project-northstar
+    â””â”€â”€ 58 evidence chunks
 ```
 
 ## Project structure
@@ -88,7 +88,7 @@ python -m commitlens.ingestion.store_cli
 
 The pipeline is:
 
-`Load → Parse/validate → Normalize → Chunk → Embed → Store`
+`Load â†’ Parse/validate â†’ Normalize â†’ Chunk â†’ Embed â†’ Store`
 
 ## Run the application
 
@@ -130,9 +130,4 @@ pytest -q
 - Runtime artifacts and generated vectors are excluded from Git.
 - The included corpus is entirely synthetic.
 
-## Submission document
 
-The Google Docs-compatible project explanation is available at:
-
-- `submission/AI_Program_Manager_Submission_Revised.docx`
-- `submission/AI_Program_Manager_Submission.md`
